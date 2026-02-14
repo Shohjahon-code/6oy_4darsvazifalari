@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{title}}</title>
+  </head>
+  <body>
+    {% for book in books %}
+    <ul>
+      <li>Book name: {{book.name}}</li>
+      <li>Book price:{{book.price}}</li>
+      <li>Book is_available: {{book.is_available}}</li>
+      <li>Book category: {{book.category}}</li>
+    </ul>
+    {% endfor %}
+  </body>
+</html>
